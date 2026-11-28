@@ -1,0 +1,9 @@
+{
+  "name": "image-tagger",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python -m http.server 8765",
+    "test": "node --test"
+  }
+}

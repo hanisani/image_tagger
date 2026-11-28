@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Image tags</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="intro">
+        <p class="eyebrow" id="eyebrow">Image tags</p>
+        <h1 id="title">Tags in your language</h1>
+        <p class="lede" id="lede">
+          Upload a photo. The app names what it sees in English, French, or Spanish.
+        </p>
+        <div class="language" role="radiogroup" aria-labelledby="language-label">
+          <span id="language-label" class="language-label">Tag language</span>
+          <div class="language-options">
+            <button type="button" role="radio" data-language="en" aria-checked="true">English</button>
+            <button type="button" role="radio" data-language="fr" aria-checked="false">Français</button>
+            <button type="button" role="radio" data-language="es" aria-checked="false">Español</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <section class="stage" aria-labelledby="drop-title">
+          <div class="drop" id="drop">
+            <img id="preview" alt="" hidden />
+            <div class="drop-copy" id="drop-copy">
+              <p id="drop-title">Drop a photo here</p>
+              <div class="actions">
+                <label class="button">
+                  <span id="browse-label">Browse files</span>
+                  <input id="file" type="file" accept="image/*" />
+                </label>
+                <button type="button" class="button button-quiet" id="sample">Try the sample photo</button>
+              </div>
+            </div>
+          </div>
+          <p class="status" id="status" role="status"></p>
+        </section>
+
+        <section class="results" aria-labelledby="tags-heading">
+          <h2 id="tags-heading">Tags</h2>
+          <ul class="tags" id="tags"></ul>
+          <p class="placeholder" id="placeholder">Your tags will show up here.</p>
+          <p class="hint" id="hint"></p>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
